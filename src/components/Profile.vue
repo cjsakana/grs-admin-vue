@@ -5,7 +5,7 @@
       <h2>个人信息</h2>
       <el-descriptions :column="1" border>
         <el-descriptions-item label="姓名">{{ userStore.user.username }}</el-descriptions-item>
-        <el-descriptions-item label="学号">{{ userStore.user.no }}</el-descriptions-item>
+        <el-descriptions-item label="工号">{{ userStore.user.no }}</el-descriptions-item>
         <el-descriptions-item label="邮箱">{{ userStore.user.email }}</el-descriptions-item>
       </el-descriptions>
     </div>
